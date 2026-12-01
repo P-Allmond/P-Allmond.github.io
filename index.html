@@ -1,17 +1,61 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Academic Website</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Parker Allmond’s mathematics teaching portfolio, including lecture notes, a teaching philosophy, and evaluations.">
+  <title>Teaching Portfolio | Parker Allmond</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>Academic Website</h1>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="index.html">Parker Allmond</a>
+      <nav aria-label="Primary">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="lecture-notes/">Lecture Notes</a>
+        <a href="philosophy.html">Teaching Philosophy</a>
+        <a href="evaluations.html">Evaluations</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap" id="main">
+    <section class="hero" aria-labelledby="name">
+      <div>
+        <p class="eyebrow">Mathematics teaching portfolio</p>
+        <h1 id="name">Parker<br>Allmond</h1>
+        <p class="intro">A collection of lecture notes and evaluations from my work as a graduate teaching assistant.</p>
+      </div>
+      <div class="portrait">
+        <img src="headshot.png" width="288" height="288" alt="Portrait of Parker Allmond">
+      </div>
+    </section>
 
-    <h2>Teaching Portfolio</h2>
-
-    <p>Welcome to my academic website.
-    Here you will find my teaching philosophy,
-    lecture notes, and instructional materials.</p>
+    <section class="portfolio" aria-labelledby="portfolio-heading">
+      <h2 id="portfolio-heading">Explore the portfolio</h2>
+      <div class="portfolio-grid">
+        <a class="portfolio-item" href="lecture-notes/">
+          <span class="item-title">Lecture Notes <span aria-hidden="true">↗</span></span>
+          <span class="item-description">Calculus III and Differential Equations</span>
+        </a>
+        <a class="portfolio-item" href="philosophy.html">
+          <span class="item-title">Teaching Philosophy <span aria-hidden="true">↗</span></span>
+          <span class="item-description">Statement in preparation</span>
+        </a>
+        <a class="portfolio-item" href="evaluations.html">
+          <span class="item-title">Evaluations &amp; Student Reviews <span aria-hidden="true">↗</span></span>
+          <span class="item-description">Student comments and teaching reports</span>
+        </a>
+        <div class="portfolio-item">
+          <span class="item-title">Résumé</span>
+          <span class="item-description">PDF pending</span>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">Parker Allmond <span>·</span> Teaching portfolio</div>
+  </footer>
 </body>
 </html>
